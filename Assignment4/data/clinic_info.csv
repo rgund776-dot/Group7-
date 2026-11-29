@@ -1,0 +1,11 @@
+Clinic_ID,Clinic_Name,Gender,City,Province,Phone,Manager,Capacity
+CL001,North Health Clinic,Male,Calgary,AB,403-555-1001,Dr. Sarah Lee,120
+CL002,Riverside Medical Centre,Female,Calgary,AB,403-555-1002,Dr. Ahmed Khan,150
+CL003,Community Wellness Clinic,Non-binary,Calgary,AB,403-555-1003,Dr. Emily Chen,80
+CL004,Central Family Health,Prefer not to say,Calgary,AB,403-555-1004,Dr. David Brown,100
+CL005,Westside Medical Clinic,Male,Edmonton,AB,780-555-1005,Dr. Olivia Martin,140
+CL006,Eastview Health Centre,Female,Edmonton,AB,780-555-1006,Dr. Michael Wilson,135
+CL007,Prairie Wellness Centre,Male,Red Deer,AB,403-555-1007,Dr. Sophia Taylor,90
+CL008,Lakeside Community Clinic,Female,Red Deer,AB,403-555-1008,Dr. James Scott,110
+CL009,Mountain Medical Centre,Non-binary,Banff,AB,403-555-1009,Dr. Ava Patel,75
+CL010,Southern Health Clinic,Prefer not to say,Lethbridge,AB,403-555-1010,Dr. Noah Green,95

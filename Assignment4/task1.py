@@ -22,8 +22,8 @@ def plot_random_signals():
         number_of_subjects, size=NUMBER_OF_SUBJECTS_TO_PLOT, replace=False
     )
 
-    figure, panels = plt.subplots(3, 1, figsize=(11, 10), sharex=True)
-    for panel, subject_number, color, line_style in zip( panels, chosen_subjects, PANEL_COLORS, PANEL_LINE_STYLES):
+    fig, ax = plt.subplots(3, 1, figsize=(11, 10), sharex=True)
+    for panel, subject_number, color, line_style in zip( ax, chosen_subjects, PANEL_COLORS, PANEL_LINE_STYLES):
         subject = subject_info.iloc[subject_number]
         panel.plot(time_seconds, breathing_signals[:, subject_number],
                    color=color, linestyle=line_style, linewidth=2)
@@ -32,13 +32,13 @@ def plot_random_signals():
         panel.tick_params(labelsize=12)
         panel.grid(alpha=0.3)
 
-    panels[-1].set_xlabel("Time (s)", fontsize=14)
-    return figure
+    ax[-1].set_xlabel("Time (s)", fontsize=14)
+    return fig
 
 def plot_age_distribution():
     ages = subject_info["age"]
     subject_index = np.arange(len(ages))
-    figure, (line_panel, box_panel, histogram_panel) = plt.subplots(1, 3, figsize=(17, 5))
+    fig, (line_panel, box_panel, histogram_panel) = plt.subplots(1, 3, figsize=(17, 5))
 
     # Line plot: age of each subject in file order
     line_panel.plot(subject_index, ages, color="tab:blue", linewidth=1.5)
@@ -59,7 +59,7 @@ def plot_age_distribution():
     histogram_panel.set_ylabel("Number of subjects", fontsize=13)
     histogram_panel.set_title("Age Distribution — Histogram", fontsize=14)
 
-    figure.tight_layout()
-    return figure
+    fig.tight_layout()
+    return fig
 # WRITTEN RESPONSE
 # write your analysis of the age distribution plots here

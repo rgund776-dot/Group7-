@@ -19,15 +19,14 @@ subject_info["breathing_rate"] = [
 
 
 def plot_age_vs_rate():
-    """Scatter plot of age (x) against breathing rate (y)."""
-    figure, panel = plt.subplots(figsize=(8, 6))
-    panel.scatter(subject_info["age"], subject_info["breathing_rate"],
+    fig, ax = plt.subplots(figsize=(8, 6))
+    ax.scatter(subject_info["age"], subject_info["breathing_rate"],
                   color="tab:purple", edgecolor="black", alpha=0.8)
-    panel.set_xlabel("Age (years)", fontsize=14)
-    panel.set_ylabel("Breathing rate (breaths per minute)", fontsize=14)
-    panel.set_title("Breathing Rate vs. Age", fontsize=16)
-    panel.grid(alpha=0.3)
-    return figure
+    ax.set_xlabel("Age (years)", fontsize=14)
+    ax.set_ylabel("Breathing rate (breaths per minute)", fontsize=14)
+    ax.set_title("Breathing Rate vs. Age", fontsize=16)
+    ax.grid(alpha=0.3)
+    return fig
 
 # WRITTEN RESPONSE
 # write your comments on the plot here

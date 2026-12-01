@@ -1,7 +1,7 @@
 import numpy as np
 import pandas as pd
 
-from task2 import compute_breathing_rate
+# from task2 import compute_breathing_rate
 
 DUPLICATE_COLUMNS = ["first_name", "last_name", "gender", "age"]
 
@@ -21,7 +21,6 @@ def remove_duplicates(subject_info):
     return subject_info.drop_duplicates(subset=DUPLICATE_COLUMNS)
 
 def build_appointment_table(appointments, events, doctors, subject_info):
-    """One row per appointment: duration (minutes), doctor, hospital, subject gender/age."""
     events = events.copy()
     events["time"] = pd.to_datetime(events["time"], format="%m/%d/%Y %H:%M")
 

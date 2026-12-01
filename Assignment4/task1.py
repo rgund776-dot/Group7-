@@ -6,7 +6,6 @@ from pathlib import Path
 DATA_DIR = Path(__file__).resolve().parent / "data"
 
 SAMPLING_FREQUENCY_HZ = 40
-NUMBER_OF_SUBJECTS_TO_PLOT = 3
 PANEL_COLORS = ["tab:blue", "tab:red", "tab:green"]
 PANEL_LINE_STYLES = ["-", "--", "-."]
 
@@ -19,7 +18,7 @@ def plot_random_signals():
 
     random_generator = np.random.default_rng()
     chosen_subjects = random_generator.choice(
-        number_of_subjects, size=NUMBER_OF_SUBJECTS_TO_PLOT, replace=False
+        number_of_subjects, size=3, replace=False
     )
 
     fig, ax = plt.subplots(3, 1, figsize=(11, 10), sharex=True)

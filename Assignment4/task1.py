@@ -58,6 +58,6 @@ def plot_age_distribution():
 # WRITTEN RESPONSE
 # write your analysis of the age distribution plots here
 '''
-the histrogram best represents age distribution as it shows how the subjects are spread across different age groups. The boxplot is good for identifying the median and overall spread, and the line plot shows how individual ages in the order they come in the dataset. The best is the histrogram because it shows the clearest overview of the distribution of ages in the 100 subjects 
+The histrogram best represents age distribution as it shows how the subjects are spread across different age groups. The boxplot is good for identifying the median and overall spread, and the line plot shows how individual ages in the order they come in the dataset. The best is the histrogram because it shows the clearest overview of the distribution of ages in the 100 subjects 
 
 '''

@@ -30,3 +30,7 @@ def plot_age_vs_rate():
 
 # WRITTEN RESPONSE
 # write your comments on the plot here
+
+'''
+Breathing rate clearly decreases as age increases. The points fall almost exactly on a straight downward line. The youngest subjects (under 18) breathe about 26 breaths per minute on average, while subjects over 40 breathe about 17 breaths per minute. There are no obvious outliers and almost no scatter around the trend.
+'''
